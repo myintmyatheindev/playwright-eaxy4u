@@ -35,6 +35,18 @@ export default defineConfig({
   /* Configure projects for major browsers */
   projects: [
     {
+      name: 'setup',
+      testMatch: /.*\.setup\.ts/,
+      use: { ...devices['Desktop Chrome'] },
+    },
+    {
+      name : 'behind-login',
+      use: { ...devices['Desktop Chrome'],
+        storageState: '.auth/user.json',
+       },
+       dependencies: ['setup'],
+    },
+    {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
     },

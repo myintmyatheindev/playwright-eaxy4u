@@ -1,0 +1,15 @@
+{
+  "cookies": [
+    {
+      "name": "ci_session",
+      "value": "33f499f1b14ada394b67ef2f755af883a8a86473",
+      "domain": "uat.eaxy4u.com",
+      "path": "/",
+      "expires": 1798696977.450533,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
